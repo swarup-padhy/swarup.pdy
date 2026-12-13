@@ -1,0 +1,34 @@
+/* Theme-reactive 45-degree architectural diagonal hatch pattern */
+.blueprint-hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-hatch) 0,
+    var(--color-hatch) 1px,
+    transparent 1px,
+    transparent 8.5px
+  );
+}
+
+/* Seamless full-width horizontal gradient hairline (Option A: soft plateau).
+   Placed in @layer components so Tailwind utilities like `sticky` win over `relative`. */
+@layer components {
+  .hairline-b {
+    position: relative;
+  }
+
+  .hairline-b::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: var(--border-width);
+    pointer-events: none;
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      var(--color-line-soft) 18%,
+      var(--color-line-soft) 82%,
+      transparent 100%
+    );
+  }
+}

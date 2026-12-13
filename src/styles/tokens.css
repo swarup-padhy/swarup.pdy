@@ -1,0 +1,70 @@
+/* ==========================================================================
+   Monochrome QA Portfolio — Simplified Design Tokens
+   Dark-first (:root default) with paired light-mode override.
+   ========================================================================== */
+
+:root {
+  /* Semantic Colors — Dark (Default) */
+  --color-bg-canvas: #0e0e0e;
+  --color-bg-surface: #131313;
+  --color-bg-hover: #1b1b1b;
+
+  --color-fg-primary: #ffffff;
+  --color-fg-inverse: #000000;
+  --color-fg-secondary: #e2e2e2;
+  --color-fg-muted: #c6c6c6;
+  --color-fg-subtle: #919191;
+
+  --color-cta-hover: #d4d4d4;
+  --color-line: #474747;
+  --color-line-soft: color-mix(in srgb, var(--color-line) 50%, transparent);
+  --color-hatch: #2a2a2a;
+
+  /* Typography Families (self-hosted variable fonts via @fontsource-variable) */
+  --ds-font-display: 'Plus Jakarta Sans Variable', system-ui, -apple-system, sans-serif;
+  --ds-font-sans: 'Instrument Sans Variable', system-ui, -apple-system, sans-serif;
+  --ds-font-mono: 'Red Hat Mono Variable', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Structural Rhythm */
+  --container-max: 75rem; /* 1200px */
+  --header-height: 3.5rem; /* 56px */
+  --rail-height: 2rem; /* 32px minor divider */
+  --section-break: 4rem; /* 64px chapter divider (48px on mobile) */
+  --measure: 42rem; /* 672px max body line length */
+  --axis-col: 12rem; /* 192px hero monogram column (aligns 224px inner axis) */
+
+  /* Radii & Borders */
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-full: 9999px;
+  --border-width: 1px;
+  --border-active: 2px;
+
+  /* Motion */
+  --duration-fast: 120ms;
+  --duration-panel: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+
+  color-scheme: dark;
+}
+
+[data-theme='light'] {
+  /* Semantic Colors — Light */
+  --color-bg-canvas: #ffffff;
+  --color-bg-surface: #f9f9f9;
+  --color-bg-hover: #f3f3f3;
+
+  --color-fg-primary: #000000;
+  --color-fg-inverse: #ffffff;
+  --color-fg-secondary: #1b1b1b;
+  --color-fg-muted: #474747;
+  --color-fg-subtle: #6e6e6e; /* 5.11:1 on #FFFFFF — passes WCAG 2.2 AA */
+
+  --color-cta-hover: #3b3b3b;
+  --color-line: #c6c6c6;
+  --color-line-soft: color-mix(in srgb, var(--color-line) 50%, transparent);
+  --color-hatch: #e2e2e2;
+
+  color-scheme: light;
+}

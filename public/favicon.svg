@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <rect width="16" height="16" fill="#0E0E0E" />
+  <g transform="translate(2, 4.5)" fill="#FFFFFF">
+    <!-- Pixel S -->
+    <rect x="1" y="0" width="4" height="1" />
+    <rect x="0" y="1" width="1" height="2" />
+    <rect x="1" y="3" width="3" height="1" />
+    <rect x="4" y="4" width="1" height="2" />
+    <rect x="0" y="6" width="4" height="1" />
+    <!-- Pixel P -->
+    <rect x="7" y="0" width="1" height="7" />
+    <rect x="8" y="0" width="3" height="1" />
+    <rect x="11" y="1" width="1" height="2" />
+    <rect x="8" y="3" width="3" height="1" />
+  </g>
+</svg>

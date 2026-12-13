@@ -1,0 +1,31 @@
+@import 'tailwindcss';
+@import './tokens.css';
+@import './base.css';
+@import './patterns.css';
+
+@theme inline {
+  --color-canvas: var(--color-bg-canvas);
+  --color-surface: var(--color-bg-surface);
+  --color-surface-hover: var(--color-bg-hover);
+
+  --color-ink-primary: var(--color-fg-primary);
+  --color-ink-inverse: var(--color-fg-inverse);
+  --color-ink-secondary: var(--color-fg-secondary);
+  --color-ink-muted: var(--color-fg-muted);
+  --color-ink-subtle: var(--color-fg-subtle);
+
+  --color-action-hover: var(--color-cta-hover);
+  --color-hairline: var(--color-line);
+  --color-hairline-soft: var(--color-line-soft);
+
+  --font-display: var(--ds-font-display);
+  --font-sans: var(--ds-font-sans);
+  --font-mono: var(--ds-font-mono);
+
+  --radius-none: var(--radius-none);
+  --radius-xs: var(--radius-sm);
+  --radius-full: var(--radius-full);
+
+  --ease-standard: var(--ease-standard);
+  --ease-enter: var(--ease-enter);
+}

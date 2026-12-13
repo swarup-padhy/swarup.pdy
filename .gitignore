@@ -1,0 +1,13 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+.DS_Store
+
+# Local design references & unoptimized source assets (kept locally, excluded from GitHub/Vercel)
+stitch_swarup.ui/
+public/Professional Headshot.png
+public/icons/
+public/og-image.svg
