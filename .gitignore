@@ -4,6 +4,7 @@ dist-ssr
 *.local
 .env
 .env.*
+!.env.example
 .DS_Store
 
 # Local design references & unoptimized source assets (kept locally, excluded from GitHub/Vercel)
