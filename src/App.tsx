@@ -2,14 +2,16 @@ import { LazyMotion, MotionConfig } from 'motion/react';
 import { Footer } from './components/layout/Footer';
 import { Header } from './components/layout/Header';
 import { ErrorBoundary } from './components/ui/ErrorBoundary';
+import { SITE_CONFIG } from './config/site';
 import { useSectionInView } from './hooks/useInView';
 import { useTheme } from './hooks/useTheme';
 import { HomePage } from './pages/HomePage';
+import { UnderDevelopment } from './pages/UnderDevelopment';
 
 const loadMotionFeatures = () =>
   import('./utils/motionFeatures').then((module) => module.default);
 
-export function App() {
+function PortfolioShell() {
   const { isDark, toggleTheme } = useTheme();
   const isProjectsActive = useSectionInView('projects');
 
@@ -45,4 +47,12 @@ export function App() {
       </MotionConfig>
     </LazyMotion>
   );
+}
+
+export function App() {
+  if (SITE_CONFIG.underDevelopment) {
+    return <UnderDevelopment />;
+  }
+
+  return <PortfolioShell />;
 }

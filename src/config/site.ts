@@ -1,8 +1,10 @@
 /**
- * Single source of truth for canonical site metadata.
- * Update SITE_URL when moving from Vercel preview domain to your custom domain.
+ * Single source of truth for canonical site metadata and launch mode.
+ * Set `underDevelopment` to `false` when ready to publish the full portfolio.
+ * Update `url` when moving from Vercel preview domain to your custom domain.
  */
 export const SITE_CONFIG = {
+  underDevelopment: true as boolean,
   url: 'https://swaruppadhy.vercel.app',
   title: 'Swarup Padhy — QA Engineer',
   description:
